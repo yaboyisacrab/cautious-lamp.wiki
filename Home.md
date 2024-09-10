@@ -1,0 +1,1 @@
+Welcome to the cautious-lamp wiki!![e](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwallpapersafari.com%2Fnintendo-3ds-wallpaper%2F&psig=AOvVaw2KmUL03UPjcCQ41sP4Yjzb&ust=1726018134920000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJCM-OCct4gDFQAAAAAdAAAAABBN)
